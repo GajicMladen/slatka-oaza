@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sr" data-tenant="slatkaoaza">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <meta name="description" content="Poručite trileće iz Slatke Oaze na Dorćolu — deset ukusa ili napravite svoje. Cara Dušana 67, Beograd." />
+    <meta name="theme-color" content="#FFF6F0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Slatka Oaza" />
+    <link rel="icon" href="/slatka-oaza/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/slatka-oaza/apple-touch-icon.png" />
+    <title>Tri Leće Slatka Oaza · Dorćol, Beograd</title>
+    <style>
+      /* Splash painted before the JS bundle arrives (slow networks): brand colour + name, replaced by React. */
+      html, body, #root { height: 100%; margin: 0; }
+      body { background: var(--color-cream-100, #fff); }
+      .splash { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--color-forest-800, #222); }
+      .splash-name { font-family: var(--font-display, sans-serif); font-weight: var(--display-weight, 400); font-size: calc(40px * var(--display-scale, 1)); letter-spacing: var(--display-tracking, 0.02em); text-transform: var(--display-case, none); }
+      .splash-sub { font: 600 12px -apple-system, BlinkMacSystemFont, system-ui, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.55; }
+    </style>
+  <style id="tenant-theme">
+ html[data-tenant="slatkaoaza"] {
+  --color-cream-50: #FFFFFF;
+  --color-cream-100: #FFF6F0;
+  --color-cream-200: #FBEADF;
+  --color-cream-300: #F3DACB;
+  --color-cream-400: #DDBBA7;
+  --color-azure-100: #FDEEE3;
+  --color-azure-200: #FADBC2;
+  --color-azure-300: #F6C9A6;
+  --color-azure-400: #EFB58A;
+  --color-on-primary: #6E1A38;
+  --color-forest-950: #2B0A15;
+  --color-forest-900: #40101F;
+  --color-forest-800: #6E1A38;
+  --color-forest-700: #7E2142;
+  --color-forest-600: #94485F;
+  --color-forest-500: #A96B7E;
+  --color-forest-400: #C294A2;
+  --color-flame-100: #F9E2E9;
+  --color-flame-200: #EFB9CA;
+  --color-flame-500: #9A2750;
+  --color-flame-600: #8C2347;
+  --color-flame-700: #721B3A;
+  --color-tomato-500: #D8432F;
+  --color-tomato-100: #FBE4DF;
+  --color-basil-500: #4F8A55;
+  --color-basil-100: #E2F0E2;
+  --color-ink: #3A1822;
+  --color-ink-2: #765760;
+  --color-ink-3: #A68E95;
+  --font-display: "Lobster", "Brush Script MT", Georgia, serif;
+  --display-scale: 0.8;
+  --display-tracking: 0;
+  --display-case: none;
+  --display-weight: 400;
+  --motif: radial-gradient(circle, rgba(140, 35, 71, 0.14) 0 2.5px, transparent 3px) 0 0 / 24px 24px, radial-gradient(circle, rgba(239, 160, 110, 0.32) 0 3.5px, transparent 4px) 12px 12px / 24px 24px, linear-gradient(#FBE6D8, #FBE6D8);
+  --glass-bg: rgba(255, 246, 240, 0.84);
+ }
+/* self-hosted display font (latin + latin-ext for Serbian diacritics); /slatka-oaza/ is filled in by vite.config.ts */
+@font-face {
+  font-family: 'Lobster';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/slatka-oaza/fonts/lobster-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lobster';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/slatka-oaza/fonts/lobster-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+    <link rel="preload" as="image" href="/slatka-oaza/pizzas/klasik.webp" />
+    <link rel="preload" as="image" href="/slatka-oaza/logo.webp" />
+    <script type="module" crossorigin src="/slatka-oaza/assets/main-DCbE2zp6.js"></script>
+    <link rel="stylesheet" crossorigin href="/slatka-oaza/assets/main-D2okk-qu.css">
+  <link rel="manifest" href="/slatka-oaza/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/slatka-oaza/registerSW.js"></script></head>
+  <body>
+    <div id="root"><div class="splash"><span class="splash-name">Slatka Oaza</span><span class="splash-sub">Učitavanje</span></div></div>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "id": "/slatka-oaza/kuhinja",
+  "name": "Slatka Oaza · Kuhinja",
+  "short_name": "Kuhinja",
+  "description": "Portal za kuhinju — Tri Leće Slatka Oaza",
+  "lang": "sr",
+  "start_url": "/slatka-oaza/kuhinja",
+  "scope": "/slatka-oaza/kuhinja",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#40101F",
+  "background_color": "#40101F",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
